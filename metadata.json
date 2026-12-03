@@ -1,0 +1,6 @@
+{
+  "name": "Tableline",
+  "description": "Restaurant host-stand floor map, live table timer board, and walk-in waitlist manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
